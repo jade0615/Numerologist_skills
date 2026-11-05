@@ -12,6 +12,8 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from lunar_python import Lunar, Solar
 
+import utils.transport
+import utils.session
 DEFAULT_RULESET = "mainline-cn-v1"
 DEFAULT_TIMEZONE = "Asia/Shanghai"
 CHINA_NAMES = {"cn", "china", "中国", "中华人民共和国", ""}
